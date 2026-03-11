@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container">
+        <h1>Недвижимость на продажу</h1>
+        <nav>
+            <ul>
+                <li><a href="data.php">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section id="about" class="about-section">
+    <div class="container">
+        <h2>О нашей компании</h2>
+
+        <!-- КНОПКА СПРАВКА -->
+        <button class="help-btn" onclick="openHelpModal()">Справка</button>
+
+        <p>Мы — профессиональная команда специалистов по продаже недвижимости.</p>
+        <p>Мы помогаем клиентам на всех этапах покупки и продажи недвижимости.</p>
+        <p>Предоставляем юридическое сопровождение и консультации.</p>
+    </div>
+</section>
+
+<!-- ДИАЛОГОВОЕ ОКНО СПРАВКИ -->
+<div id="helpModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeHelpModal()">&times;</span>
+
+        <h2>Справка: как пользоваться сайтом</h2>
+
+        <p>
+            Данный веб-сайт предназначен для просмотра, выбора и анализа объектов недвижимости.
+        </p>
+
+        <ul>
+            <li>Просматривайте список объектов на главной странице.</li>
+            <li>Нажимайте кнопку «Подробнее» для просмотра детальной информации.</li>
+            <li>Добавляйте объекты в избранное для быстрого доступа.</li>
+            <li>Оставляйте отзывы об объектах недвижимости.</li>
+            <li>Используйте меню навигации для перехода между разделами сайта.</li>
+        </ul>
+
+        <p>
+            Окно справки открывается по кнопке «Справка» и закрывается нажатием на крестик.
+        </p>
+
+        <p><em>Веб-приложение разработано в учебных целях.</em></p>
+    </div>
+</div>
+
+<footer class="main-footer">
+    <div class="container">
+        <p>&copy; 2025 Недвижимость. Все права защищены.</p>
+    </div>
+</footer>
+
+<script>
+    function openHelpModal() {
+        document.getElementById("helpModal").classList.add("show");
+    }
+
+    function closeHelpModal() {
+        document.getElementById("helpModal").classList.remove("show");
+    }
+</script>
+
+</body>
+</html>

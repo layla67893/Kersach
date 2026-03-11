@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Как мы работаем</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+        <div class="screen">
+      <div class="div">
+        <div class="overlap">
+          
+           <div class="container-fluid border-bottom py-2">
+              <div class="container d-flex justify-content-between align-items-center flex-wrap">
+  <!-- Левый блок: ссылки (скрываются на телефоне) -->
+  <div class="d-none d-md-flex flex-wrap align-items-center gap-3">
+    <a href="#" class="text-decoration-none text-dark">Наша команда</a>
+    <a href="#" class="text-decoration-none text-dark">Блог</a>
+    <a href="#" class="text-decoration-none text-dark">Проекты</a>
+    <a href="#" class="text-decoration-none text-dark">Контакты</a>
+  </div>
+
+  <!-- Центр: поиск (скрывается на телефоне) -->
+  <div class="d-none d-lg-flex align-items-center gap-2">
+    <input type="text" class="search-input" placeholder="Поиск">
+    <span class="search-icon">&#128269;</span>
+  </div>
+
+  <!-- Правый блок: корзина, город и номер – всегда видно -->
+  <div class="d-flex flex-row text-end gap-3 align-items-center justify-content-space">
+    <img src="cart.png" alt="Cart" height="24">
+      <span class="text-muted small">Екатеринбург</span>
+      <span class="fw-bold">+7 391 205 22 55</span>
+  </div>
+</div>
+
+  </div>
+  <!-- Нижняя полоса -->
+  <div class="container-fluid py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+    <!-- Левая часть: логотип -->
+    <div class="d-flex align-items-center">
+      <img src="logo.png" alt="Logo" style="height: 30px;">
+    </div>
+
+    <!-- Центр: меню (только на md и выше) -->
+    <div class="d-none d-lg-flex align-items-center gap-1 flex-wrap">
+      <a href="#" class="text-decoration-none text-dark fw-medium">Каталог</a>
+      <a href="#" class="text-decoration-none text-dark">Застройщикам</a>
+      <a href="#" class="text-decoration-none text-dark">Администрации</a>
+      <a href="#" class="text-decoration-none text-dark">Проектировщикам</a>
+      <a href="#" class="text-decoration-none text-dark">Управляющим компаниям</a>
+    </div>
+
+    <!-- Правая часть: бургер (только на телефоне) -->
+    <!-- Бургер-иконка вручную (3 полоски) -->
+<button class="btn d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+    <path fill-rule="evenodd" d="M2.5 12.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm0-4a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm0-4a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11z"/>
+  </svg>
+</button>
+
+
+    <!-- Правая часть: кнопка (только на md и выше) -->
+    <button class=" btn-orange d-none d-md-block px-1 py-1">Оставить заявку</button>
+  </div>
+
+  <!-- Кнопка на всю ширину для телефонов -->
+  <div class="container mt-3 d-md-none">
+    <button class=" btn-orange w-100 py-2">Оставить заявку</button>
+  </div>
+
+  <!-- Offcanvas меню для мобильного -->
+  <!-- Offcanvas меню для мобильного -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Меню</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body d-flex flex-column gap-2">
+    <a href="#" class="text-decoration-none text-dark fw-medium">Каталог</a>
+    <a href="#" class="text-decoration-none text-dark">Застройщикам</a>
+    <a href="#" class="text-decoration-none text-dark">Администрации</a>
+    <a href="#" class="text-decoration-none text-dark">Проектировщикам</a>
+    <a href="#" class="text-decoration-none text-dark">Управляющим компаниям</a>
+  </div>
+</div>
+
+  <section class="process-section container-fluid py-5">
+    <h2 class="text-center fw-bold mb-4"style="color: white">Как мы работаем?</h2>
+
+    <div class="text-center mb-4 fw-semibold"style="color: white">
+      Исходные данные:
+      <span class="text-secondary">Дизайн-проект, Бюджет, Картинка из интернета, Эскиз, Концепция ЖК</span>
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center fw-bold mb-4" style="color: white";>Результат!</div>
+
+    <div class="row g-4 text-center justify-content-center">
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Готовим 3D визуализацию</p>
+          <span class="step-number">01</span>
+        </div>
+      </div>
+
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Проводим виртуальный тур по будущей площадке</p>
+          <span class="step-number">02</span>
+        </div>
+      </div>
+
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Составляем смету</p>
+          <span class="step-number">03</span>
+        </div>
+      </div>
+
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Подписываем договор</p>
+          <span class="step-number">04</span>
+        </div>
+      </div>
+
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Приступаем к реализации</p>
+          <span class="step-number">05</span>
+        </div>
+      </div>
+
+      <div class="col-md-4 step-box">
+        <div class="box p-3 rounded shadow-sm">
+          <p>Через 45 дней площадка готова</p>
+          <span class="step-number">✔</span>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <button class="btn text-white px-5 py-2" id="orderBtn">Заказать проект</button>
+    </div>
+  </section>
+<section class="container my-5">
+    <div class="row justify-content-between align-items-center mb-4">
+      <div class="col-lg-7">
+        <h1 class="fw-bold">Скорость строительства детской площадки <span class="text-orange">под ключ</span></h1>
+      </div>
+      <div class="col-lg-4 text-end">
+        <div class="display-5 fw-bold text-orange">45
+        </div>
+        <p>Рабочих дней</p>
+        <button class="btn btn-orange px-4 py-2 mt-2">Начать сейчас</button>
+      </div>
+    </div>
+
+  <div class="container">
+    <div class="advantages">
+      <div class="advantage">
+        Гарантия для застройщиков <span class="highlight">5 лет</span>
+      </div>
+      <div class="advantage">
+        Все детали каталогизированы и <span class="highlight">доступны к заказу</span>.
+      </div>
+      <div class="advantage">
+        <span class="highlight">Гарантийное и постгарантийное</span> обслуживание.
+      </div>
+      <div class="advantage">
+        Ремонт оборудования составляет <span class="highlight">не более 2 недель</span>.
+      </div>
+    </div>
+    <div class="review">
+      <h3>Отзывы</h3>
+      <p>Жители выбирают ЖК с нашими детскими площадками!</p>
+      <img src="img1.png" alt="Детская площадка">
+    </div>
+  </div>
+
+    <div class="mt-5">
+      <h3 class="fw-bold">Фото испытаний</h3>
+      <p>Компания «Наш Двор [Сибирь]» является надежным поставщиком оборудования для детских и спортивных площадок...</p>
+      <div id="slider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="main.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="img2.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="img3.png" class="d-block w-100" alt="..." />
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#slider" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#slider" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+   <section class="developer-section text-white py-5">
+    <div class="container">
+      <div class="row align-items-center justify-content-center">
+        <!-- Текст -->
+        <div class="col-lg-6 col-md-12 px-5 fade-in">
+          <h2 class="fw-bold mb-4">Почему нас выбирают застройщики?</h2>
+          <ul class="list-unstyled fs-5">
+            <li>1. Качество и долговечность МАФ;</li>
+            <li>2. Оптимальное соотношение “цена/функциональное разнообразие”;</li>
+            <li>3. Безопасность, наличие сертификатов МАФ для приёмки;</li>
+            <li>4. Широкий ассортимент;</li>
+            <li>5. Уникальные решения, выделяющие ЖК;</li>
+            <li>6. Репутация поставщика.</li>
+          </ul>
+          <div class="d-flex gap-3 mt-4 flex-wrap">
+            <span class="small-text">Остались вопросы? Получите бесплатную консультацию в WhatsApp</span>
+            <a href="#" class="btn text-white" style="background-color: #28a745;">💬 Консультация</a>
+          </div>
+        </div>
+
+        <!-- Картинка -->
+        <div class="col-lg-6 col-md-12 text-center mt-4 mt-lg-0 fade-in">
+          <img src="гыгыгыг.png" alt="Здание" class="img-fluid rounded shadow" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-light py-5">
+      <!-- Фильтр и поиск -->
+      <div class="d-flex flex-wrap justify-content-between align-items-center border p-3 rounded mb-4">
+        <h5 class="mb-0">Мини каталог</h5>
+        <input id="searchInput" type="text" class="form-control w-25" placeholder="Поиск" />
+        <select id="categoryFilter" class="form-select w-auto">
+          <option>Все</option>
+          <option>Детские качели</option>
+          <option>Горки</option>
+        </select>
+      </div>
+
+      <!-- Товары -->
+      <div class="row g-4" id="productList">
+        <!-- Карточки -->
+        <div class="col-md-3 product" data-category="Детские качели">
+          <div class="card h-100">
+            <img src="picture (1).png" class="card-img-top" alt="Продукт" />
+            <div class="card-body">
+              <h6 class="card-title">Детский городок (6-и башенный)</h6>
+              <p class="text-muted">Артикул: 3601</p>
+              <a href="#" class="btn btn-warning w-100">Добавить в корзину 🛒</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 product" data-category="Детские качели">
+          <div class="card h-100">
+            <img src="picture (1).png" class="card-img-top" alt="Продукт" />
+            <div class="card-body">
+              <h6 class="card-title">Детский городок (6-и башенный)</h6>
+              <p class="text-muted">Артикул: 3601</p>
+              <a href="#" class="btn btn-warning w-100">Добавить в корзину 🛒</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 product" data-category="Детские качели">
+          <div class="card h-100">
+            <img src="picture (1).png" class="card-img-top" alt="Продукт" />
+            <div class="card-body">
+              <h6 class="card-title">Детский городок (6-и башенный)</h6>
+              <p class="text-muted">Артикул: 3601</p>
+              <a href="#" class="btn btn-warning w-100">Добавить в корзину 🛒</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 product" data-category="Детские качели">
+          <div class="card h-100">
+            <img src="picture (1).png" class="card-img-top" alt="Продукт" />
+            <div class="card-body">
+              <h6 class="card-title">Робот (6-и башенный)</h6>
+              <p class="text-muted">Артикул: 3601</p>
+              <a href="#" class="btn btn-warning w-100">Добавить в корзину 🛒</a>
+            </div>
+          </div>
+        </div>
+        <!-- Копируй и вставляй ещё карточки при необходимости -->
+      </div>
+      <!-- Кнопки внизу -->
+<div class="mt-5 d-flex flex-column flex-md-row justify-content-center gap-3 catalog-buttons">
+  <a href="#" class="catalog-btn">Перейти в каталог</a>
+  <a href="#" class="download-link">📄 Скачать весь каталог</a>
+</div>
+    </div>
+  </section>
+   <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Как выбрать поставщика?</h2>
+          <p class="mb-4">
+            Впишите свою почту в форму снизу и вы получите тест, благодаря которому сможете оценивать поставщиков оборудования для детских и спортивных площадок!
+          </p>
+          <form id="testForm" class="needs-validation" novalidate>
+            <div class="row g-2 mb-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Имя" required />
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Email" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-warning w-100 mb-2">Получить тест</button>
+            <div class="form-check small">
+              <input class="form-check-input" type="checkbox" id="consent" required />
+              <label class="form-check-label" for="consent">
+                Согласен(-на) на <a href="#" class="text-decoration-underline text-white">обработку персональных данных</a>
+              </label>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="тумбочка.png" alt="Площадка" class="img-fluid rounded shadow" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="bg-black text-white py-5 mt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <img src="logo.png" alt="Наш Двор" style="max-width: 150px;" />
+          <p class="mt-2 mb-1"><a href="#" class="text-white-50">Договор</a></p>
+          <p><a href="#" class="text-white-50">Пользовательское соглашение</a></p>
+          <p class="small text-white-50 mb-0">© 2023 Наш Двор</p>
+        </div>
+        <div class="col-md-2">
+          <h6>О компании</h6>
+          <p><a href="#" class="text-white-50">Блог</a></p>
+          <p><a href="#" class="text-white-50">Представители</a></p>
+          <p><a href="#" class="text-white-50">Контакты</a></p>
+        </div>
+        <div class="col-md-2">
+          <h6>Каталог</h6>
+          <p><a href="#" class="text-white-50">Детские площадки</a></p>
+          <p><a href="#" class="text-white-50">Оборудование</a></p>
+          <p><a href="#" class="text-white-50">Благоустройство</a></p>
+        </div>
+        <div class="col-md-2">
+          <h6>Контакты</h6>
+          <p class="text-white-50">mail@rewiew.ru</p>
+          <p class="text-white-50">Екатеринбург</p>
+          <p class="text-white-50">(391) 205-22-35</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Для клиента</h6>
+          <p><a href="#" class="text-white-50">Застройщикам</a></p>
+          <p><a href="#" class="text-white-50">Архитекторам</a></p>
+          <p><a href="#" class="text-white-50">Проектировщикам</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Объекты в JavaScript — вывод ответов и примеров</title>
+</head>
+<body>
+
+<h2>Объекты в JavaScript — теория и практика</h2>
+
+<!-- Кнопка запуска -->
+<button id="runCode">Запустить демонстрацию</button>
+
+<!-- Вывод результатов -->
+<pre id="output"></pre>
+
+<script>
+function runExample() {
+    const out = document.getElementById("output");
+    out.textContent = ""; // очистка
+
+    function log(text) {
+        out.textContent += text + "\n";
+    }
+
+    // === 1. Что такое объект в JS ===
+    log("1. Что понимается под объектом в JavaScript?");
+    log("Объект — это структура данных вида «ключ: значение». Пример: { name: 'Иван', age: 20 }");
+    log("");
+
+    // === 2. Пример пользовательского объекта ===
+    log("2. Пример пользовательского объекта:");
+    const person = {
+        name: "Иван",
+        age: 25,
+        isStudent: false,
+        greet: function() {
+            return 'Привет! Меня зовут ' + this.name;
+        }
+    };
+    log(JSON.stringify(person, null, 2));
+    log("");
+
+    // === 3. Пример доступа к свойствам ===
+    log("3. Доступ к свойствам объекта:");
+    log("person.name → " + person.name);
+    log("person['age'] → " + person["age"]);
+    log("person.greet() → " + person.greet());
+    log("");
+
+    // === 4. Удаление свойства ===
+    log("4. Удаление свойства команды delete:");
+    delete person.age;
+    log("delete person.age → теперь age: " + person.age);
+    log("");
+
+    // === 5. Проверка существования свойства ===
+    log("5. Проверка свойства оператором 'in':");
+    log("'name' in person → " + ("name" in person));
+    log("'age' in person → " + ("age" in person));
+    log("");
+
+    // === 6. Перебор свойств объекта ===
+    log("6. Перебор свойств объекта циклом for...in:");
+    for (let key in person) {
+        log(key + ": " + person[key]);
+    }
+    log("");
+
+    // === Дополнительно: демонстрация второго объекта car ===
+    log("=== Дополнительная демонстрация с объектом car ===");
+
+    const car = {
+        brand: "Toyota",
+        model: "Camry",
+        year: 2020,
+        drive() {
+            return "Машина едет...";
+        }
+    };
+
+    log("car.brand → " + car.brand);
+    log("car.model → " + car.model);
+    log("car.drive() → " + car.drive());
+
+    car.color = "black";
+    log("Добавлено свойство color → " + car.color);
+
+    delete car.year;
+    log("После delete car.year → year in car = " + ("year" in car));
+
+    log("Перебор car:");
+    for (let k in car) {
+        log(k + ": " + car[k]);
+    }
+}
+    
+document.getElementById("runCode").addEventListener("click", runExample);
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Интерфейсные события JavaScript</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            background: #f0f0f0;
+            padding: 10px;
+        }
+
+        .block {
+            padding: 15px;
+            border: 1px solid #ccc;
+            margin-bottom: 25px;
+            background: #fafafa;
+        }
+
+        .demo-box {
+            border: 1px dashed #666;
+            padding: 10px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+
+<h1>Демонстрация интерфейсных событий JavaScript  ЛАБА 15</h1>
+
+
+<!-- 1. События мыши -->
+<h2>1. События мыши</h2>
+<div class="block">
+    <button id="mouseBtn">Наведи и нажми</button>
+    <p id="mouseResult"></p>
+</div>
+
+
+<!-- 2. События клавиатуры -->
+<h2>2. События клавиатуры</h2>
+<div class="block">
+    <input type="text" id="keyInput" placeholder="Нажмите любую клавишу">
+    <p id="keyResult"></p>
+</div>
+
+
+<!-- 3. Drag & Drop -->
+<h2>3. Drag & Drop</h2>
+<div class="block">
+    <div id="dragItem" draggable="true"
+         style="width:80px;height:80px;background:orange;cursor:grab;">
+    </div>
+
+    <div id="dropZone"
+         style="width:200px;height:200px;border:2px dashed #000;margin-top:10px;">
+        Перетащите объект сюда
+    </div>
+
+    <p id="dragResult"></p>
+</div>
+
+
+<!-- 4. События указателя -->
+<h2>4. События указателя</h2>
+<div class="block">
+    <div id="pointerArea" class="demo-box" style="height:80px;background:#e1ecff;">
+        Нажмите и двигайте указатель здесь
+    </div>
+    <p id="pointerResult"></p>
+</div>
+
+
+<!-- 5. События прокрутки -->
+<h2>5. События полосы прокрутки</h2>
+<div class="block">
+    <div id="scrollBox" style="height:120px;overflow:auto;border:1px solid black;">
+        <p>Длинный текст для прокрутки...</p>
+        <p>Строка 2...</p>
+        <p>Строка 3...</p>
+        <p>Строка 4...</p>
+        <p>Строка 5...</p>
+        <p>Строка 6...</p>
+    </div>
+    <p id="scrollResult"></p>
+</div>
+
+
+<!-- 6. Сенсорные события -->
+<h2>6. События сенсорного экрана</h2>
+<div class="block">
+    <div id="touchArea" class="demo-box" style="height:80px;background:#e8ffe2;">
+        Коснитесь пальцем (на телефоне)
+    </div>
+    <p id="touchResult"></p>
+</div>
+
+
+<!-- 7. Таймеры -->
+<h2>7. События, связанные с таймером</h2>
+<div class="block">
+    <button id="timerBtn">Запустить таймер</button>
+    <p id="timerResult"></p>
+</div>
+
+
+
+<!-- ===========================
+      ОБЪЕДИНЁННЫЙ SCRIPT
+=============================== -->
+<script>
+
+// 1. События мыши
+mouseBtn.addEventListener("mouseover", () => {
+    mouseResult.textContent = "Мышь наведена на кнопку";
+});
+mouseBtn.addEventListener("click", () => {
+    mouseResult.textContent = "Кнопка нажата";
+});
+
+
+// 2. События клавиатуры
+keyInput.addEventListener("keydown", e => {
+    keyResult.textContent = "Вы нажали: " + e.key;
+});
+
+
+// 3. Drag & Drop
+dragItem.addEventListener("dragstart", () => {
+    dragResult.textContent = "Начато перетаскивание";
+});
+dropZone.addEventListener("dragover", e => e.preventDefault());
+dropZone.addEventListener("drop", () => {
+    dropZone.appendChild(dragItem);
+    dragResult.textContent = "Объект помещён в зону";
+});
+
+
+// 4. События указателя
+pointerArea.addEventListener("pointerdown", () => {
+    pointerResult.textContent = "Указатель нажат";
+});
+pointerArea.addEventListener("pointermove", () => {
+    pointerResult.textContent = "Указатель двигается...";
+});
+
+
+// 5. События прокрутки
+scrollBox.addEventListener("scroll", () => {
+    scrollResult.textContent = "Прокрутка: " + scrollBox.scrollTop + "px";
+});
+
+
+// 6. Сенсорные события
+touchArea.addEventListener("touchstart", () => {
+    touchResult.textContent = "Касание началось";
+});
+touchArea.addEventListener("touchmove", () => {
+    touchResult.textContent = "Палец движется";
+});
+
+
+// 7. Таймеры
+timerBtn.addEventListener("click", () => {
+    timerResult.textContent = "Ждём 2 секунды...";
+
+    setTimeout(() => {
+        timerResult.textContent = "Таймер сработал!";
+    }, 2000);
+});
+
+</script>
+
+</body>
+</html>
+
+
+
+
+</html>

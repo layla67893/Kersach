@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мини-игра ООП на JS</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #f0f8ff;
+      font-family: Arial, sans-serif;
+    }
+    #score {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .enemy {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      position: absolute;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="score">Очки: 0</div>
+
+  <script>
+    // Класс игрока
+    class Player {
+      constructor() {
+        this.score = 0;
+      }
+
+      addScore(points) {
+        this.score += points;
+      }
+
+      getScore() {
+        return this.score;
+      }
+    }
+
+    // Базовый класс врага
+    class Enemy {
+      constructor(color, points) {
+        this.color = color;
+        this.points = points;
+        this.element = document.createElement("div");
+        this.element.classList.add("enemy");
+        this.element.style.backgroundColor = this.color;
+        this.spawn();
+      }
+
+      spawn() {
+        this.x = Math.random() * (window.innerWidth - 50);
+        this.y = Math.random() * (window.innerHeight - 50);
+        this.element.style.left = this.x + "px";
+        this.element.style.top = this.y + "px";
+        document.body.appendChild(this.element);
+      }
+
+      destroy() {
+        this.element.remove();
+        if (this.interval) {
+          clearInterval(this.interval); // останавливаем движение
+        }
+      }
+    }
+
+    // Красный враг
+    class RedEnemy extends Enemy {
+      constructor() {
+        super("red", 5);
+      }
+    }
+
+    // Синий враг с движением
+    class BlueEnemy extends Enemy {
+      constructor() {
+        super("blue", 10);
+        this.dx = 2; // скорость по X
+        this.startMoving();
+      }
+
+      startMoving() {
+        this.interval = setInterval(() => {
+          this.x += this.dx;
+          if (this.x <= 0 || this.x >= window.innerWidth - 50) {
+            this.dx *= -1; // отражение от границ
+          }
+          this.element.style.left = this.x + "px";
+        }, 20);
+      }
+    }
+
+    // Класс игры
+    class Game {
+      constructor() {
+        this.player = new Player();
+        this.scoreDisplay = document.getElementById("score");
+        this.start();
+      }
+
+      start() {
+        this.spawnEnemy();
+      }
+
+      spawnEnemy() {
+        let enemy;
+        if (Math.random() > 0.5) {
+          enemy = new RedEnemy();
+        } else {
+          enemy = new BlueEnemy();
+        }
+
+        enemy.element.addEventListener("click", () => {
+          this.player.addScore(enemy.points);
+          this.updateScore();
+          enemy.destroy();
+          this.spawnEnemy(); // создаём нового врага
+        });
+      }
+
+      updateScore() {
+        this.scoreDisplay.textContent = "Очки: " + this.player.getScore();
+      }
+    }
+
+    // Запуск игры
+    let game = new Game();
+  </script>
+</body>
+</html>

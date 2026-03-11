@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Формы, валидация, RegExp</title>
+    <link rel="stylesheet" href="лаба18.css">
+</head>
+<body>
+
+<h1>Лабораторная работа: Формы, Валидация, RegExp</h1>
+
+<div class="card">
+    <h2>Задание 1 — Получение данных формы</h2>
+
+    <form id="userForm">
+        <label>Имя:
+            <input type="text" id="nameField">
+        </label>
+
+        <label>Возраст:
+            <input type="number" id="ageField">
+        </label>
+
+        <label>
+            <input type="checkbox" id="agreeCheck"> Согласен с условиями
+        </label><br><br>
+
+        <label>Пол:</label><br>
+        <label><input type="radio" name="gender" value="Мужчина"> Мужчина</label>
+        <label><input type="radio" name="gender" value="Женщина"> Женщина</label>
+
+        <br><br>
+
+        <label>Город:
+            <select id="cityList">
+                <option>Москва</option>
+                <option>Казань</option>
+                <option>Сочи</option>
+                <option>Пермь</option>
+            </select>
+        </label>
+
+        <button type="button" id="formBtn">Получить данные</button>
+    </form>
+</div>
+
+<div class="card">
+    <h2>Задание 2 — Валидация форм</h2>
+
+    <form id="validForm">
+        <label>Email (HTML5):
+            <input type="email" id="emailHTML" required>
+        </label>
+
+        <label>Телефон (JS):
+            <input type="text" id="phoneJS" placeholder="+7-900-000-00-00">
+        </label>
+
+        <label>Пароль (RegExp):
+            <input type="password" id="passReg">
+        </label>
+
+        <button type="button" id="validBtn">Проверить</button>
+    </form>
+
+    <div id="validResult" class="output-box"></div>
+</div>
+
+<div class="card">
+    <h2>Задание 3 — RegExp и методы строк</h2>
+
+    <textarea id="textArea" placeholder="Введите текст для обработки..."></textarea>
+    <button id="regTest">Проверить RegExp</button>
+
+    <div id="regOut" class="output-box"></div>
+</div>
+
+<script src="лаба18.js"></script>
+</body>
+</html>
